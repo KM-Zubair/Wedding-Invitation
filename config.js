@@ -6,7 +6,7 @@ window.WEDDING = {
 
     monogram: ["Z", "R"],
 
-    weddingDate: "",
+    weddingDate: "2027-03-19T18:00:00+06:00",
     timezone: "Asia/Dhaka",
 
     photo: "assets/couple.webp",
